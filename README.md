@@ -7,7 +7,7 @@
 - 📫 How to reach me: harikrishnan200665@gmail.com
 - 😄 Pronouns: He/Him
 - ⚡ Fun fact: Stoic men, fan of Robert Downey Jr, Mark Zuckerberg
-- 📓 I also Use Github to just share my knowledge
+- 📓 I also Use Github to share my knowledge
 ---
 ### Link Tree:
 - 🥇 [My Ted ed talk](https://www.youtube.com/watch?v=Kgb7yvq7MnU)
