@@ -3,7 +3,7 @@
 - 🏫 Currently persuing UG in AIML(3rd year)
 - ⭐ Public speaker | Bibliophilic | GitHub project creator | loves to experiment and try new things | Programmer | Stoic man | Minimalist
 - 👀 I’m interested in Coding, public speaking, and most technical skills
-- 🌱 I’m Learning AI
+- 🌱 I’m currently learning Cloud workspace management
 - 📫 How to reach me: harikrishnan200665@gmail.com
 - 😄 Pronouns: He/Him
 - ⚡ Fun fact: Stoic men, fan of Robert Downey Jr, Mark Zuckerberg
